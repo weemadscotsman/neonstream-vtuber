@@ -1,0 +1,8 @@
+{
+  "name": "NeonStream V-Tuber Studio",
+  "description": "A professional-grade V-Tuber studio with AI-powered background removal, generative backgrounds (Veo/Imagen), and avatar creation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
